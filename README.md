@@ -1,6 +1,6 @@
 # I'm Swasthik Yesh
 
-### A Developer on a continuous journey of learning, building and mastering modern technologies.
+### A Developer.
 
 <h3 align="left">Connect with me:</h3>
   <a href="https://www.linkedin.com/in/swasthikyesh/" target="_blank">
