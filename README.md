@@ -1,4 +1,4 @@
-# 🪫 Swasthik Yesh
+# Swasthik Yesh
 
 **`Chaotic generalist`**
 
