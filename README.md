@@ -1,12 +1,12 @@
 # 👾 Swasthik Yesh
 
-**`Chaotic generalist`**
+**`Generalist`**
 
 ### 🖥️ Projects
 
-Pinned repositories showcase my key projects with more details available on my Website.
+Pinned repositories showcase my on going projects with more details available on my Website.
 <p></p>
-<a href="https://yourwebsite.com" target="_blank">
+<a href="swasthikyesh.in" target="_blank">
   <img 
     alt="Website" 
     title="Website" 
@@ -18,7 +18,15 @@ Pinned repositories showcase my key projects with more details available on my W
 
 ### 🏅 Achievements
 
-Participated in multiple hackathons and events with further details available on my Linkedin.
+  Paper Published (Enhancing STEAM Education Using Virtual Technologies: An Augmented Reality and Virtual Reality-Based Approach) - IEEE 
+  2nd Place - Hack Hunt at SMVITM
+  1st Place - Monaithon Hackathon at JNNCE, Shivamogga
+  Top 15 - IEEE Eureka 2025
+  1st Place - Hack-a-thon at SMVITM
+  2nd Place - Hacknight 2024 at Sahyadri Engineering College
+  Best Project - Technical Project Ideation at SMVITM
+
+Further details available on my Linkedin.
 <p></p>
 <a href="https://linkedin.com/in/swasthikyesh" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -29,6 +37,8 @@ Participated in multiple hackathons and events with further details available on
 ### 💻 Languages and Tools
 <p></p>
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+
 #
