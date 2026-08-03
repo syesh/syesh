@@ -18,13 +18,13 @@ Pinned repositories showcase my on going projects with more details available on
 
 ### 🏅 Achievements
 
-- 📄 **IEEE Paper Published** – *Enhancing STEAM Education Using Virtual Technologies: An Augmented Reality and Virtual Reality-Based Approach*
-- 🥇 **1st Place** – MONAITHON Hackathon, JNNCE, Shivamogga
-- 🥇 **1st Place** – Hack-a-thon, SMVITM
-- 🥈 **2nd Place** – Hack Hunt, SMVITM
-- 🥈 **2nd Place** – HackNight 2024, Sahyadri Engineering College
-- 🌟 **Top 15 Finalist** – IEEE Eureka 2025
-- 💡 **Best Project Award** – Technical Project Ideation, SMVITM
+-  **IEEE Paper Published** – *Enhancing STEAM Education Using Virtual Technologies: An Augmented Reality and Virtual Reality-Based Approach*
+-  **1st Place** – MONAITHON Hackathon, JNNCE, Shivamogga
+-  **1st Place** – Hack-a-thon, SMVITM
+-  **2nd Place** – Hack Hunt, SMVITM
+-  **2nd Place** – HackNight 2024, Sahyadri Engineering College
+-  **Top 15 Finalist** – IEEE Eureka 2025
+-  **Best Project Award** – Technical Project Ideation, SMVITM
 
 Further details available on my Linkedin.
 <p></p>
