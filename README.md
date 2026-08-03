@@ -6,7 +6,7 @@
 
 Pinned repositories showcase my on going projects with more details available on my Website.
 <p></p>
-<a href="swasthikyesh.in" target="_blank">
+<a href="[swasthikyesh.in](https://swasthikyesh.in/)" target="_blank">
   <img 
     alt="Website" 
     title="Website" 
