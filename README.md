@@ -1,6 +1,6 @@
 # 👾 Swasthik Yesh
 
-**`Generalist`**
+**`Adaptive`**
 
 ### 🖥️ Projects
 
