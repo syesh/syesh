@@ -4,7 +4,7 @@
 
 ### 🖥️ Projects
 
-Pinned repositories showcase my on going projects with more details available on my Website.
+Pinned repositories showcase my on going projects.
 "Website in development"
 <p></p>
 <a href="https://swasthikyesh.in/" target="_blank">
