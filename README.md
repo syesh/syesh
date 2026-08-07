@@ -5,7 +5,7 @@
 ### 🖥️ Projects
 
 Pinned repositories showcase my on going projects.
-"Website in development"
+<p>"Website in development"</p>
 <p></p>
 <a href="https://swasthikyesh.in/" target="_blank">
   <img 
