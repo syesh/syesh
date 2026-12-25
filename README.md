@@ -2,25 +2,26 @@
 
 <p align="center"><strong>Curious</strong> · Full-Stack Developer · IEEE-Published Researcher</p>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<p align="center">
+  <a href="https://swasthikyesh.in/" target="_blank">
+    <img alt="Website" title="Website" src="https://img.shields.io/badge/Website%20(In%20Dev)-C2410C?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/swasthikyesh" target="_blank">
+    <img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/syesh" target="_blank">
+    <img alt="GitHub" title="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="75%" />
+</p>
 
 ## 📌 About Me
-- 💡 B.E. Computer Science & Engineering student (Class of 2027, CGPA 8.36) at **SMVITM, Karnataka**, building full-stack web applications, AI-enabled tools, and hackathon projects.
-- 📄 IEEE-published author (*Enhancing STEAM Education Using Virtual Technologies: An Augmented Reality and Virtual Reality-Based Approach*) with hands-on experience in React, Next.js, TypeScript, Node.js, and databases.
-- 🌐 Portfolio website: [swasthikyesh.in](https://swasthikyesh.in/) *(in development)*
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=syesh&theme=nightowl&hide_border=true&cache_seconds=86400" alt="syesh's GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=syesh&theme=github-dark&mode=dark" alt="Swasthik Yesh's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=syesh&theme=github-dark&mode=dark" alt="Swasthik Yesh's Activity Graph" />
-</p>
+- 💡 B.E. Computer Science & Engineering student (**Class of 2027 · CGPA 8.36**) at **SMVITM, Karnataka**, building full-stack web apps, AI-enabled tools, and hackathon projects
+- 📄 **IEEE-published author** (*Enhancing STEAM Education Using Virtual Technologies: An Augmented Reality and Virtual Reality-Based Approach*)
+- 🚧 Pinned repositories showcase ongoing work alongside my website (`swasthikyesh.in`, currently in development)[cite: 1]
 
 ## 🛠️ Languages & Tools
 
@@ -59,39 +60,36 @@
 
 ## 🖥️ Featured Projects
 
-- **[libriya](https://github.com/syesh/libriya)** *(Next.js, React, JavaScript, Tailwind CSS)* — Distraction-free EPUB reader with multiple layouts/themes, EPUB.js & Project Gutenberg/Gutendex integration, reading status tracking, HMAC-signed session auth, and CSP/SSRF security hardening.
-- **[DACMI](https://app.dacmi.in/)** *(React, TypeScript, Python)* — Decentralized AI Cognitive Memory Infrastructure; contributed to the Admin Module, initial React/TypeScript frontend, multi-format document uploads, and workflow testing.
-- **[Form Shell](https://form-shell.vercel.app/)** *(Next.js, TypeScript, Firebase)* — AI-powered online exam proctoring platform with responsive UI and browser-based security controls (tab-switch detection, clipboard restrictions, shortcut blocking)[cite: 1].
-
-<a href="https://swasthikyesh.in/" target="_blank">
-  <img alt="Website" title="Website" src="https://img.shields.io/badge/My%20Website-C2410C?style=for-the-badge" />
-</a>
+| Project | Stack | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **libriya** | Next.js, React, JS, Tailwind | Distraction-free EPUB reader, Gutenberg/Gutendex search, reading status tracking, HMAC auth & CSP/SSRF hardening | [Repo](https://github.com/syesh/libriya) |
+| **DACMI** | React, TypeScript, Python | Decentralized AI Cognitive Memory Infrastructure — Admin Module, frontend UI, multi-format uploads & testing | [Live](https://app.dacmi.in/) |
+| **Form Shell** | Next.js, TypeScript, Firebase | AI-powered online exam proctoring with tab-switch, clipboard & shortcut restrictions | [Live](https://form-shell.vercel.app/) |
 
 ## 🏅 Achievements & Honors
 
-- **IEEE Paper Published** – *Enhancing STEAM Education Using Virtual Technologies: An Augmented Reality and Virtual Reality-Based Approach*
-- **3rd Runner-Up** – HPL (College Techfest, 2026)[cite: 1]
-- **1st Place** – MONAITHON Hackathon, JNNCE, Shivamogga (2025)[cite: 1]
-- **1st Place** – Hack-a-thon, SMVITM (2025)[cite: 1]
-- **Top 15 Finalist** – IEEE Eureka (IEEE Pune Section, 2025)[cite: 1]
-- **2nd Place** – HackNight 2024, Sahyadri Engineering College[cite: 1]
-- **2nd Place** – Hack Hunt, SMVITM
-- **Best Project Award** – Technical Project Ideation, SMVITM
+> [!NOTE]
+> **Published Research:** *Enhancing STEAM Education Using Virtual Technologies: An Augmented Reality and Virtual Reality-Based Approach* (IEEE)
+
+- 🥇 **1st Place** — MONAITHON Hackathon, JNNCE, Shivamogga (2025)
+- 🥇 **1st Place** — Hack-a-thon, SMVITM (2025)
+- 🥈 **2nd Place** — HackNight 2024, Sahyadri Engineering College
+- 🥈 **2nd Place** — Hack Hunt, SMVITM
+- 🥉 **3rd Runner-Up** — HPL, College Techfest (2026)
+- 🏆 **Top 15 Finalist** — IEEE Eureka, IEEE Pune Section (2025)
+- 🌟 **Best Project Award** — Technical Project Ideation, SMVITM
 
 ## 📜 Certifications
-- **30-Day Artificial Intelligence Career Challenge (AICC)** – Skyllx[cite: 1]
-- **Web and Mobile Application Development with React.js and React Native** – Manipal Career Academy[cite: 1]
+- **30-Day Artificial Intelligence Career Challenge (AICC)** — Skyllx
+- **Web and Mobile Application Development with React.js and React Native** — Manipal Career Academy
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://github.com/syesh" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
   <a href="https://linkedin.com/in/swasthikyesh" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;" />
   </a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=swasthikyesh@gmail.com&su=Connecting%20with%20Swasthik%20Yesh" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;" />
   </a>
 </p>
 
