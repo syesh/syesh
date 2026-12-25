@@ -30,7 +30,6 @@ Final-year CSE student (Class of 2027 · CGPA 8.36) at SMVITM, building full-sta
   </a>
 </p>
 
-
 ## Stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
