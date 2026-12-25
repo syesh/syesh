@@ -62,6 +62,6 @@ Final-year CSE student (Class of 2027 · CGPA 8.36) at SMVITM, building full-sta
   <img src="https://www.gitskins.com/api/section/projects?username=syesh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135507901%3Fu%3Dcc8f4ebbf5bb1fb357fa0cb72589ec2201ff6ec0%26v%3D4" alt="syesh projects visual" />
 </p>
 
-- **[DACMI](https://app.dacmi.in/)** — Decentralized AI cognitive memory platform.
+- >>> Check out My New Adventure >>> **[DACMI](https://app.dacmi.in/)**
 
 
