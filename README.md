@@ -66,9 +66,3 @@ Final-year CSE student (Class of 2027 · CGPA 8.36) at SMVITM, building full-sta
 - **3rd Runner-Up** — HPL, College Techfest (2026)
 - **Top 15 Finalist** — IEEE Eureka, IEEE Pune Section (2025)
 - **Best Project Award** — Technical Project Ideation, SMVITM
-
-## Activity
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=syesh&theme=neon" alt="syesh contribution activity" />
-</p>
