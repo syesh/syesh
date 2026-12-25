@@ -3,7 +3,7 @@
 <p align="center"><strong>Curious</strong> · Full Stack Developer · CSE Student</p>
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="55%" />
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="45%" />
 </p>
 
 <p align="center">
@@ -21,6 +21,15 @@
 ## About
 
 Final-year CSE student (Class of 2027 · CGPA 8.36) at SMVITM, building full-stack apps, AI tools and IEEE-published author.
+
+## Highlights
+
+<p align="center">
+  <a href="https://ieeexplore.ieee.org/document/11378526" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=%F0%9F%93%84+IEEE+Paper+Published;%F0%9F%A5%87+1st+Place+%E2%80%94+MONAITHON+Hackathon+(2025);%F0%9F%A5%87+1st+Place+%E2%80%94+Hack-a-thon%2C+SMVITM+(2025);%F0%9F%A5%88+2nd+Place+%E2%80%94+HackNight+2024%2C+Sahyadri;%F0%9F%8F%86+Top+15+Finalist+%E2%80%94+IEEE+Eureka+(2025)" alt="Highlights Typing SVG" />
+  </a>
+</p>
+
 
 ## Stack
 
@@ -56,10 +65,3 @@ Final-year CSE student (Class of 2027 · CGPA 8.36) at SMVITM, building full-sta
 - **[DACMI](https://app.dacmi.in/)** — Decentralized AI cognitive memory platform.
 
 
-## Highlights
-
-<p align="center">
-  <a href="https://ieeexplore.ieee.org/document/11378526" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=%F0%9F%93%84+IEEE+Paper+Published;%F0%9F%A5%87+1st+Place+%E2%80%94+MONAITHON+Hackathon+(2025);%F0%9F%A5%87+1st+Place+%E2%80%94+Hack-a-thon%2C+SMVITM+(2025);%F0%9F%A5%88+2nd+Place+%E2%80%94+HackNight+2024%2C+Sahyadri;%F0%9F%8F%86+Top+15+Finalist+%E2%80%94+IEEE+Eureka+(2025)" alt="Highlights Typing SVG" />
-  </a>
-</p>
