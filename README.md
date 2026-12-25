@@ -63,14 +63,3 @@ Final-year CSE student (Class of 2027 · CGPA 8.36) at SMVITM, building full-sta
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=%F0%9F%93%84+IEEE+Paper+Published;%F0%9F%A5%87+1st+Place+%E2%80%94+MONAITHON+Hackathon+(2025);%F0%9F%A5%87+1st+Place+%E2%80%94+Hack-a-thon%2C+SMVITM+(2025);%F0%9F%A5%88+2nd+Place+%E2%80%94+HackNight+2024%2C+Sahyadri;%F0%9F%8F%86+Top+15+Finalist+%E2%80%94+IEEE+Eureka+(2025)" alt="Highlights Typing SVG" />
   </a>
 </p>
-
-| Recognition | Event / Venue | Year |
-| :--- | :--- | :---: |
-| 📄 **IEEE Paper Published** | [Enhancing STEAM Education Using Virtual Technologies](https://ieeexplore.ieee.org/document/11378526) | — |
-| 🥇 **1st Place** | MONAITHON Hackathon, JNNCE, Shivamogga | 2025 |
-| 🥇 **1st Place** | Hack-a-thon, SMVITM | 2025 |
-| 🥈 **2nd Place** | HackNight, Sahyadri Engineering College | 2024 |
-| 🥈 **2nd Place** | Hack Hunt, SMVITM | — |
-| 🥉 **3rd Runner-Up** | HPL, College Techfest | 2026 |
-| 🏆 **Top 15 Finalist** | IEEE Eureka, IEEE Pune Section | 2025 |
-| 🌟 **Best Project Award** | Technical Project Ideation, SMVITM | — |
