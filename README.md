@@ -58,11 +58,15 @@ Final-year CSE student (Class of 2027 · CGPA 8.36) at SMVITM, building full-sta
 
 ## Highlights
 
-- **1st Place** — MONAITHON Hackathon, JNNCE, Shivamogga (2025)
-- **1st Place** — Hack-a-thon, SMVITM (2025)
-- **2nd Place** — HackNight 2024, Sahyadri Engineering College
-- **IEEE Paper Published** — *https://ieeexplore.ieee.org/document/11378526*
-- **2nd Place** — Hack Hunt, SMVITM
-- **3rd Runner-Up** — HPL, College Techfest (2026)
-- **Top 15 Finalist** — IEEE Eureka, IEEE Pune Section (2025)
-- **Best Project Award** — Technical Project Ideation, SMVITM
+<p align="center">
+  <a href="https://ieeexplore.ieee.org/document/11378526" target="_blank">
+    <img src="https://img.shields.io/badge/IEEE%20Paper-Published-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE Paper Published" />
+  </a>
+  <img src="https://img.shields.io/badge/MONAITHON%20'25-1st%20Place-FFD700?style=for-the-badge&logo=trophy&logoColor=black" alt="1st Place MONAITHON" />
+  <img src="https://img.shields.io/badge/SMVITM%20Hack--a--thon%20'25-1st%20Place-FFD700?style=for-the-badge" alt="1st Place Hack-a-thon" />
+  <img src="https://img.shields.io/badge/HackNight%20'24-2nd%20Place-C0C0C0?style=for-the-badge" alt="2nd Place HackNight" />
+  <img src="https://img.shields.io/badge/Hack%20Hunt-2nd%20Place-C0C0C0?style=for-the-badge" alt="2nd Place Hack Hunt" />
+  <img src="https://img.shields.io/badge/HPL%20'26-3rd%20Runner--Up-CD7F32?style=for-the-badge" alt="3rd Runner-Up HPL" />
+  <img src="https://img.shields.io/badge/IEEE%20Eureka%20'25-Top%2015%20Finalist-00F7FF?style=for-the-badge" alt="Top 15 Finalist" />
+  <img src="https://img.shields.io/badge/Project%20Ideation-Best%20Project-9B59B6?style=for-the-badge" alt="Best Project Award" />
+</p>
