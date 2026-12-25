@@ -20,7 +20,7 @@
 
 ## About
 
-Final-year CSE student (Class of 2027 · CGPA 8.36) at SMVITM, building full-stack apps, AI tools, and IEEE-published research.
+Final-year CSE student (Class of 2027 · CGPA 8.36) at SMVITM, building full-stack apps, AI tools and IEEE-published author.
 
 ## Stack
 
@@ -53,16 +53,15 @@ Final-year CSE student (Class of 2027 · CGPA 8.36) at SMVITM, building full-sta
   <img src="https://www.gitskins.com/api/section/projects?username=syesh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135507901%3Fu%3Dcc8f4ebbf5bb1fb357fa0cb72589ec2201ff6ec0%26v%3D4" alt="syesh projects visual" />
 </p>
 
-- **[libriya](https://github.com/syesh/libriya)** — Personal EPUB reading space built with Next.js and React.
 - **[DACMI](https://app.dacmi.in/)** — Decentralized AI cognitive memory platform.
-- **[Form Shell](https://form-shell.vercel.app/)** — AI-powered online exam proctoring web app.
+
 
 ## Highlights
 
-- **IEEE Paper Published** — *Enhancing STEAM Education Using Virtual Technologies: An Augmented Reality and Virtual Reality-Based Approach*
 - **1st Place** — MONAITHON Hackathon, JNNCE, Shivamogga (2025)
 - **1st Place** — Hack-a-thon, SMVITM (2025)
 - **2nd Place** — HackNight 2024, Sahyadri Engineering College
+- **IEEE Paper Published** — *https://ieeexplore.ieee.org/document/11378526*
 - **2nd Place** — Hack Hunt, SMVITM
 - **3rd Runner-Up** — HPL, College Techfest (2026)
 - **Top 15 Finalist** — IEEE Eureka, IEEE Pune Section (2025)
