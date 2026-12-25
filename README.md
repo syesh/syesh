@@ -62,5 +62,5 @@ Final-year CSE student (Class of 2027 · CGPA 8.36) at SMVITM, building full-sta
 </p>
 
 <p align="center">
-  🚀 Currently building <strong><a href="https://app.dacmi.in/" target="_blank">DACMI</a></strong> — check out what's live.
+  **🚀 Currently building <strong><a href="https://app.dacmi.in/" target="_blank">DACMI</a></strong> — check out what's live.**
 </p>
